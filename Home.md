@@ -1,5 +1,5 @@
 Welcome to the download wiki!
-`// package main
+```// package main
 
 
 // import "fmt"
@@ -120,4 +120,4 @@ func query() int {
     time.Sleep(time.Duration(n) * time.Millisecond)
     return n
 }
-`
+```
